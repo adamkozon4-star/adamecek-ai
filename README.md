@@ -1,2 +1,3 @@
-# adamecek-ai
-Link-in-bio stranka pre @adamecek.ai
+# adamecek.ai
+
+Link-in-bio stránka pre Instagram @adamecek.ai (index.html).
