@@ -210,25 +210,27 @@ a{color:inherit}
 .pick{padding:72px 0;background:#fff;border-top:1px solid var(--line)}
 .pick h2{font-size:clamp(32px,4.4vw,50px);margin:10px 0 10px}
 .pick>.wrap>p{color:#30343f;margin:0 0 26px;max-width:620px}
-.cards5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.cards5{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
 .cards5 a{display:block;text-decoration:none;border-radius:18px;overflow:hidden;border:2px solid var(--ink);background:var(--ink);transition:transform .15s;position:relative}
 .cards5 a:hover{transform:translateY(-3px)}
-.cards5 img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.cards5 img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.cards5 a.best{grid-column:span 2;grid-row:span 2}
+.cards5 a.best span{font-size:18px;padding:13px 16px}
 .cards5 span{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:10px 12px;color:#fff;font-weight:700;font-size:14.5px}
 .cards5 span b{color:var(--lime);white-space:nowrap}
 .cards5 a.best{box-shadow:0 0 0 4px var(--lime),0 18px 40px -18px #0008}
-@media(max-width:980px){.cards5{grid-template-columns:repeat(2,minmax(0,1fr))}.cards5 a.best{grid-column:1/-1}}
+@media(max-width:980px){.cards5{grid-template-columns:repeat(2,minmax(0,1fr))}.cards5 a.best{grid-column:1/-1;grid-row:auto}}
 </style>
 <section class="pick" id="vyber"><div class="wrap">
   <span class="eyebrow">Vyber si</span>
   <h2>Jeden skill za 7 €, alebo všetky za 19 €.</h2>
   <p>Každý skill si môžeš kúpiť samostatne. Po jednom by všetky štyri stáli 28 €, v balíčku ušetríš 9 €.</p>
   <div class="cards5">
-    <a class="best" href="https://mutnanek.gumroad.com/l/skilly"><img src="/img/bundle.webp" alt=""><span>Všetky 4 skilly <b>19 €</b></span></a>
-    <a href="https://mutnanek.gumroad.com/l/motion-design"><img src="/img/motion.webp" alt=""><span>Motion Design <b>7 €</b></span></a>
-    <a href="https://mutnanek.gumroad.com/l/palm-city-pro-kit"><img src="/img/palm.webp" alt=""><span>Palm City Pro <b>7 €</b></span></a>
-    <a href="https://mutnanek.gumroad.com/l/in-this-town-pro-kit"><img src="/img/itt.webp" alt=""><span>In This Town Pro <b>7 €</b></span></a>
-    <a href="https://mutnanek.gumroad.com/l/replika-1-1"><img src="/img/remake.webp" alt=""><span>Replika 1:1 <b>7 €</b></span></a>
+    <a class="best" href="https://mutnanek.gumroad.com/l/skilly"><img src="/img/c_bundle.webp" alt="" loading="lazy"><span>Všetky 4 skilly <b>19 €</b></span></a>
+    <a href="https://mutnanek.gumroad.com/l/motion-design"><img src="/img/c_motion.webp" alt="" loading="lazy"><span>Motion Design <b>7 €</b></span></a>
+    <a href="https://mutnanek.gumroad.com/l/palm-city-pro-kit"><img src="/img/c_palm.webp" alt="" loading="lazy"><span>Palm City Pro <b>7 €</b></span></a>
+    <a href="https://mutnanek.gumroad.com/l/in-this-town-pro-kit"><img src="/img/c_itt.webp" alt="" loading="lazy"><span>In This Town Pro <b>7 €</b></span></a>
+    <a href="https://mutnanek.gumroad.com/l/replika-1-1"><img src="/img/c_remake.webp" alt="" loading="lazy"><span>Replika 1:1 <b>7 €</b></span></a>
   </div>
 </div></section>
 

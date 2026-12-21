@@ -83,8 +83,8 @@ header p em{color:var(--ink);font-size:1.2em}
   </a>
 
   <a class="big" href="/skilly/">
+    <img class="cov" src="/img/c_bundle.webp" alt="Všetky 4 skilly na AI videá, 19 €">
     <div class="top">
-      <div class="ic"><img src="/img/bundle.webp" alt=""></div>
       <div><h3>Všetky skilly na AI videá · <b>19 €</b></h3><p>Všetky 4 skilly v jednom balíku. Po jednom by stáli 28 €, takto ušetríš 9 €.</p></div>
     </div>
     <div class="btn"><span>Chcem balík skillov</span><span>→</span></div>
@@ -97,14 +97,16 @@ header p em{color:var(--ink);font-size:1.2em}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
 .grid a{display:block;border-radius:16px;overflow:hidden;background:var(--card);border:2px solid var(--card);box-shadow:0 10px 22px -16px #000a;transition:transform .15s}
 .grid a:hover{transform:translateY(-2px)}
-.grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.grid .bar{display:block;padding:8px 6px 9px;text-align:center;color:#fff;font-weight:900;font-size:14px;letter-spacing:.02em;text-transform:uppercase;line-height:1.15}
+.big .cov{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:12px;background:#fff}
 </style>
 <div class="grid-h"><h2>Skilly po jednom</h2><span>každý 7 €</span></div>
 <nav class="grid" aria-label="Skilly po jednom">
-  <a href="https://mutnanek.gumroad.com/l/motion-design"><img src="/img/motion.webp" alt="Motion Design skill, 7 €"></a>
-  <a href="https://mutnanek.gumroad.com/l/palm-city-pro-kit"><img src="/img/palm.webp" alt="Palm City Pro Kit, 7 €"></a>
-  <a href="https://mutnanek.gumroad.com/l/in-this-town-pro-kit"><img src="/img/itt.webp" alt="In This Town Pro Kit, 7 €"></a>
-  <a href="https://mutnanek.gumroad.com/l/replika-1-1"><img src="/img/remake.webp" alt="Replika 1:1 skill, 7 €"></a>
+  <a href="https://mutnanek.gumroad.com/l/motion-design"><img src="/img/c_motion.webp" alt="Motion Design skill, 7 €" loading="lazy"><span class="bar">Motion Design</span></a>
+  <a href="https://mutnanek.gumroad.com/l/palm-city-pro-kit"><img src="/img/c_palm.webp" alt="Palm City Pro Kit skill, 7 €" loading="lazy"><span class="bar">Palm City Pro</span></a>
+  <a href="https://mutnanek.gumroad.com/l/in-this-town-pro-kit"><img src="/img/c_itt.webp" alt="In This Town Pro Kit skill, 7 €" loading="lazy"><span class="bar">In This Town Pro</span></a>
+  <a href="https://mutnanek.gumroad.com/l/replika-1-1"><img src="/img/c_remake.webp" alt="Replika 1:1 skill, 7 €" loading="lazy"><span class="bar">Replika 1:1</span></a>
 </nav>
 
 <style>
