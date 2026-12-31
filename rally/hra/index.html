@@ -14,7 +14,10 @@ html,body{margin:0;height:100%;background:#0d1014;color:#fff;font-family:InterD,
 #bar button{width:52px;height:52px;border:0;border-radius:14px;background:rgba(10,14,20,.62);color:#fff;font:700 26px/1 InterD,system-ui;touch-action:manipulation}#bar button:active{background:#ffb23e;color:#12141c}
 #lname{flex:1;min-width:0;border-radius:14px;background:rgba(10,14,20,.62);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:16px;line-height:1.2;color:#ffb23e}#lname small{font-weight:600;font-size:12px;color:#fff;opacity:.8}
 .mob #hint{position:fixed;left:0;right:0;bottom:calc(92px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:700;font-size:18px;text-shadow:0 1px 8px #000;pointer-events:none}#hint span{display:block;font-size:44px;line-height:1}#hint p{grid-column:1/3;margin:8px 0 0;font-size:16px;font-weight:600}
+/* odznak hostingu je vpravo dole, ovládanie ide nad neho */
+.nf #lv{bottom:86px}.nf.mob #bar{bottom:calc(84px + env(safe-area-inset-bottom))}.nf.mob #hint{bottom:calc(162px + env(safe-area-inset-bottom))}
 </style></head><body>
+<script>if(/netlify\.app$/.test(location.hostname)||/[?&]nf/.test(location.search))document.body.classList.add('nf')</script>
 <div id="wrap"><canvas id="out" width="720" height="1280"></canvas></div><canvas id="gl" style="display:none"></canvas>
 <div id="help"><b>Ovládanie</b><br>↑ plyn · ↓ brzda · ← → zatáčanie<br><b>0–9, Q, W, E</b> = úroveň grafiky 0–12<br><b>+ / −</b> = o úroveň vyššie/nižšie · <b>R</b> = znova<br>Úroveň 0 je low-poly. Každá ďalšia pridá jednu techniku.</div>
 <div id="lv"></div>
